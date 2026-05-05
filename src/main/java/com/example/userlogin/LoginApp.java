@@ -70,7 +70,7 @@ public class LoginApp extends Application {
 
             boolean hasCapitalLetter = false;
 
-            for (int i = 0; i < userName.length(); i++) {
+            for (int i = 0; i < passWord.length(); i++) {
                 if (Character.isUpperCase(passWord.charAt(i))) {
                     hasCapitalLetter = true;
                     break;
@@ -118,10 +118,10 @@ public class LoginApp extends Application {
         launch();
     }
 
-    public static boolean checkLogin(String url, String dbUser, String dbPassword, String userName, String password) {
-
-        return Main.checkLogin(url, dbUser, dbPassword, userName, password);
-    }
+//    public static boolean checkLogin(String url, String dbUser, String dbPassword, String userName, String password) {
+//
+//        return Main.loggedIn(url, dbUser, dbPassword, userName, password);
+//    }
 
 }
 
